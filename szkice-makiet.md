@@ -1,0 +1,1 @@
+![szkice makiet](http://i61.tinypic.com/2ry0nph.jpg)
