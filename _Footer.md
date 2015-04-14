@@ -1,0 +1,1 @@
+![Poprawione szkice makiet](http://i58.tinypic.com/95pff5.jpg)
