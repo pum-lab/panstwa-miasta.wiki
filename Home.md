@@ -1,4 +1,4 @@
-Wersja naszej aplikacji: http://www21.zippyshare.com/v/bxgc6Wue/file.html 
+Wersja naszej aplikacji: http://www19.zippyshare.com/v/BCQL6NgM/file.html
 
 (Podczas ostatniego wysyłania projektu na Gita okazało się, że projekt z niego pobrany zawiera błędy mimo, że przedtem się kompilował. Dzieje się tak dlatego, ponieważ Github for Windows wyrzuca jakieś błędy z synchronizacją podczas aktualizacji projektu. Dlatego umieszczamy projekt w razie problemów na hostingu.)
 
